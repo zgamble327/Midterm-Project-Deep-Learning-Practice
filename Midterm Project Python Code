@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, confusion_matrix, classification_rep
 from sklearn.preprocessing import StandardScaler
 
 # ===============================
-# 2. Load Dataset
+# 2. Load Dataset (MUST CHANGE THE DIRECTORY TO WHERE EVER YOU DOWNLOADED email_spam_dataset.csv)
 # ===============================
 data = pd.read_csv("C:/Users/zachg/Downloads/email_spam_dataset.csv")
 
